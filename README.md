@@ -13,6 +13,7 @@ I work at the intersection of commercial strategy and engineering: if a growth w
 | [marketing-mix-modeling](https://github.com/Nathaniel-Gate/marketing-mix-modeling) | Marketing science in R: adstock, saturation curves, channel ROI decomposition, and budget optimisation |
 | [ab-testing-toolkit](https://github.com/Nathaniel-Gate/ab-testing-toolkit) | Experimentation rigour in Python: power analysis, Bayesian + frequentist inference, and why peeking at dashboards inflates false positives |
 | [open-banking-dashboard](https://github.com/Nathaniel-Gate/open-banking-dashboard) | Full-stack Node.js: UK open-banking connectors (Monzo/Starling) with an append-only, no-data-loss transaction store |
+| [github-portfolio-agent](https://github.com/Nathaniel-Gate/github-portfolio-agent) | The agent that maintains this profile: weekly, test-gated, one real improvement per repo — LLM judgment inside deterministic safety rails |
 
 ## Toolbox
 
